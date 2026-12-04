@@ -14,7 +14,7 @@ body:
     attributes:
       label: Phel version
       description: Output of `vendor/bin/phel --version`
-      placeholder: v0.54.0
+      placeholder: v1.0.0
     validations:
       required: true
   - type: input
@@ -22,7 +22,7 @@ body:
     attributes:
       label: PHP version
       description: Output of `php -v` (first line)
-      placeholder: PHP 8.5.x
+      placeholder: PHP 8.6.x
     validations:
       required: true
   - type: textarea
