@@ -10,7 +10,7 @@ cd cli-skeleton
 composer install
 ```
 
-You need PHP 8.5 or newer and Composer. `composer install` also points Git at `.githooks/`, so the pre-commit hook runs the fast gate.
+You need PHP 8.6 or newer and Composer. `composer install` also points Git at `.githooks/`, so the pre-commit hook runs the fast gate.
 
 ## Before you push
 
