@@ -1,6 +1,6 @@
 # cli-skeleton
 
-Phel CLI skeleton (PHP 8.5, phel-lang `^1.0.0-rc3`). `src/core/` is pure logic, `src/commands/` is the IO boundary, `src/app.phel` lists the commands. Read `docs/architecture.md` before adding code and `CONTRIBUTING.md` before a PR.
+Phel CLI skeleton (PHP 8.6, phel-lang `^1.0`). `src/core/` is pure logic, `src/commands/` is the IO boundary, `src/app.phel` lists the commands. Read `docs/architecture.md` before adding code and `CONTRIBUTING.md` before a PR.
 
 ## Commands
 
