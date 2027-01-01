@@ -16,7 +16,7 @@ A starting point for a command-line app in [Phel](https://phel-lang.org/), a fun
 - PHP 8.6 or newer, and [Composer](https://getcomposer.org/).
 - Or Docker: the repo includes a `Dockerfile` and a compose file (see [Docker](#docker)).
 
-The skeleton requires phel-lang `^1.0`.
+The skeleton requires phel-lang `^1.1`.
 
 ## Quick start
 
