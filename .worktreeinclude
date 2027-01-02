@@ -6,7 +6,9 @@
 /.claude/CLAUDE.md
 /.claude/agent-memory-local/
 /.claude/rules/
+/.claude/settings.json
 /.claude/settings.local.json
+/.codex/hooks.json
 /AGENTS.md
 /agnostic-ai.local.yaml
 # <<< agnostic-ai (managed) <<<
